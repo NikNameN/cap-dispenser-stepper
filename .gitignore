@@ -1,0 +1,16 @@
+# Arduino / STM32duino
+build/
+*.bin
+*.hex
+*.elf
+*.map
+
+# Python
+__pycache__/
+*.pyc
+
+# Резервные копии и ОС
+*.bak
+*.bak_*
+Thumbs.db
+.DS_Store
